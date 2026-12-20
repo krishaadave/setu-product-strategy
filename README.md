@@ -32,7 +32,7 @@ That split decides the go-to-market. Nobody downloads Setu. A district rolls it 
 | SAM of roughly 300,000 to 350,000 workers | Assumption, not sourced | Order of magnitude for sizing only |
 | SOM of one pilot district, 150 to 400 workers | Assumption, not sourced | The shape of a first deployment |
 | 41 minutes average register maintenance per report | Cited from the project documents, not measured by me | How big the prize is, if it holds |
-| Workers preferred Setu to paper after three or four sessions | Her account from informal sessions, not a scripted test | A signal worth testing properly, not a result |
+| Workers preferred Setu to paper after three or four sessions | My account from informal sessions, not a scripted test | A signal worth testing properly, not a result |
 | Net minutes saved per report | Not measured | Nothing yet |
 | Extraction accuracy on real field speech | Not measured | Nothing yet |
 | Sustained repeat use after a pilot ends | Not measured | Nothing yet |
