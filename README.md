@@ -170,3 +170,5 @@ What I deliberately do not track: downloads, registered users, and reports creat
 - Every number attached to a future date in this document is a target, and the gate next to it says what result would stop the plan.
 
 Written by Krishaa Dave, December 2026.
+
+Related: [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout) is the product this strategy covers, and a live demo from a different project is at [krishaadave.github.io/support-copilot-demo](https://krishaadave.github.io/support-copilot-demo/).
