@@ -172,3 +172,5 @@ What I deliberately do not track: downloads, registered users, and reports creat
 Written by Krishaa Dave, December 2026.
 
 Related: [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout) is the product this strategy covers, and a live demo from a different project is at [krishaadave.github.io/support-copilot-demo](https://krishaadave.github.io/support-copilot-demo/).
+
+Related: [setu-usage-and-iteration-record](https://github.com/krishaadave/setu-usage-and-iteration-record) records who used Setu, what their pushback changed, and what the live build still gets wrong.
