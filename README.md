@@ -2,7 +2,7 @@
 
 Setu is a voice-first tool for India's frontline health workers. A worker speaks a household visit note in Hindi, Setu turns it into a structured report, she checks it and approves it, and it saves before she leaves the doorstep.
 
-Status: working prototype, no pilot yet. This is the plan for the next twelve months, the three bets it rests on, and the numbers I would hold myself to. Every figure here is marked as sourced, observed, an assumption or a target. Nothing is presented as measured that was not measured.
+Status: working prototype, used by 18 ASHA workers. No paid deployment and no outcome data yet. This is the plan for the next twelve months, the three bets it rests on, and the numbers I would hold myself to. Every figure here is marked as sourced, observed, an assumption or a target. Nothing is presented as measured that was not measured.
 
 The research, the decision log and the working prototype live in [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout).
 
