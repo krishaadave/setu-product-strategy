@@ -28,7 +28,7 @@ That split decides the go-to-market. Nobody downloads Setu. A district rolls it 
 | --- | --- | --- |
 | Six recorded conversations with ASHA workers, five written up as R1 to R5 | Done, my own recordings, October 2026 | Two product decisions below are grounded in these |
 | Working prototype: capture, structure, check, confirm, save, with a live demo | Built | The loop is technically possible in a browser today |
-| About 1M ASHA workers nationally | Sourced, but the source is not named in my records | A ceiling on the market, nothing more |
+| About 1M ASHA workers nationally | Source not named in my records | A ceiling on the market, nothing more |
 | SAM of roughly 300,000 to 350,000 workers | Assumption, not sourced | Order of magnitude for sizing only |
 | SOM of one pilot district, 150 to 400 workers | Assumption, not sourced | The shape of a first deployment |
 | 41 minutes average register maintenance per report | Cited from the project documents, not measured by me | How big the prize is, if it holds |
