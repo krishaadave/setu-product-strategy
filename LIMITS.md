@@ -6,7 +6,7 @@ The README is a plan, and every figure attached to a future date in it is a targ
 
 - **Six conversations with ASHA workers**, October 2026, in Hindi, recorded by me. Five were written up as R1 to R5 for the coursework. The recordings are not published here.
 - **A working prototype**, in [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout), that runs the loop this plan assumes.
-- **One sourced market figure:** about 1M ASHA workers nationally. It is a ceiling on the market, nothing more.
+- **One sourced market figure:** about 1M ASHA workers nationally. It is a ceiling on the market, nothing more, and the source behind it is not named in my records, so it cannot be checked from this repo.
 
 ## What is not recorded
 

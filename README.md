@@ -28,7 +28,7 @@ That split decides the go-to-market. Nobody downloads Setu. A district rolls it 
 | --- | --- | --- |
 | Six recorded conversations with ASHA workers, five written up as R1 to R5 | Done, my own recordings, October 2026 | Two product decisions below are grounded in these |
 | Working prototype: capture, structure, check, confirm, save, with a live demo | Built | The loop is technically possible in a browser today |
-| About 1M ASHA workers nationally | Sourced | A ceiling on the market, nothing more |
+| About 1M ASHA workers nationally | Sourced, but the source is not named in my records | A ceiling on the market, nothing more |
 | SAM of roughly 300,000 to 350,000 workers | Assumption, not sourced | Order of magnitude for sizing only |
 | SOM of one pilot district, 150 to 400 workers | Assumption, not sourced | The shape of a first deployment |
 | 41 minutes average register maintenance per report | Cited from the project documents, not measured by me | How big the prize is, if it holds |
@@ -56,7 +56,7 @@ The worker cannot buy. What a programme buys is supervision capacity: fewer repo
 
 **Cheapest test that would prove it wrong:** a paper list. Print the flagged reports for two supervisors for two weeks before building any queue, and count what they do with it. Two weeks, no code.
 
-**What stops it:** under 30 percent of flagged reports acted on, or supervisors asking for the whole register instead of the exceptions. That would mean the only value is the worker's own time and the buyer is an HR or compliance budget rather than programme delivery, which changes the pricing and the sales motion.
+**What stops it:** under 70 percent of flagged reports acted on, or supervisors asking for the whole register instead of the exceptions. That would mean the only value is the worker's own time and the buyer is an HR or compliance budget rather than programme delivery, which changes the pricing and the sales motion.
 
 ### Bet 3: Depth before breadth
 
@@ -153,9 +153,9 @@ What I deliberately do not track: downloads, registered users, and reports creat
 
 ## Three things that would kill it
 
-1. **Correction costs more than writing.** If fixing Setu's draft takes longer than writing the report from scratch, the product is a tax on the worker. Tested in Q1 by timing both. Kill if total time is not at least 30 percent below baseline.
+1. **Correction costs more than writing.** Tested in Q1 by timing both, on the same two measures the Q1 gate uses. Kill if time spent correcting the draft is not under half the time it replaces, or if total time from visit end to filed report is not at least 30 percent below that worker's own baseline. The first measure is the tax on the worker; the second is whether her evening comes back.
 2. **The buyer has no budget line.** State procurement runs on an 18 to 24 month cycle, and NGO and CSR programmes treat reporting tools as overhead inside an existing grant. If there is no paid pilot by the end of Q3, this is a grant-funded programme, not a company, and it should be run as one.
-3. **The supervisor never adopts.** Then the district sees no aggregate change, the tool is one more app, and workers drop it when the pilot money ends. Tested in Q2 by queue usage. Kill if under 30 percent of flagged reports are touched by a supervisor.
+3. **The supervisor never adopts.** Then the district sees no aggregate change, the tool is one more app, and workers drop it when the pilot money ends. Tested in Q2 by queue usage. Kill if under 70 percent of flagged reports are touched by a supervisor.
 
 ## What would make me change my mind
 
@@ -170,13 +170,13 @@ What I deliberately do not track: downloads, registered users, and reports creat
 - The six ASHA interviews are my own recordings from October 2026, in Hindi, with respondents anonymised. Five were written up for the coursework as R1 to R5.
 - The two research-forced decisions (hybrid input, and a cap of three clarifying questions per record) come from those interviews, and the reasoning is in the companion repo.
 - The 41-minute figure is a time-motion study cited in the project documents. I have not reproduced it.
-- The 1M worker figure is the one sourced market number. SAM and SOM are my assumptions and are labelled as such.
+- The 1M worker figure is the one sourced market number. The source is not named in my records, so it cannot be cited here, and the companion repo says the same. SAM and SOM are my assumptions and are labelled as such.
 - Every number attached to a future date in this document is a target, and the gate next to it says what result would stop the plan.
 
 What is not recorded, and what this plan cannot show, is set out in [LIMITS.md](LIMITS.md).
 
 Written by Krishaa Dave, December 2026.
 
-Related: [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout) is the product this strategy covers, and a live demo from a different project is at [krishaadave.github.io/support-copilot-demo](https://krishaadave.github.io/support-copilot-demo/).
+Related: [setu-visit-closeout](https://github.com/krishaadave/setu-visit-closeout) is the product this strategy covers.
 
 Related: [setu-usage-and-iteration-record](https://github.com/krishaadave/setu-usage-and-iteration-record) records who used Setu, what their pushback changed, and what the live build still gets wrong.
