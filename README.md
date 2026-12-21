@@ -70,6 +70,10 @@ One report type, one dialect, one district until the loop closes. Extraction qua
 
 Measure first, because the central claim (fewer minutes, fewer corrections) is cheap to test and everything downstream depends on it. Make the loop trustworthy second, because one wrong number saved destroys a supervisor's trust in a way no feature recovers. Prove someone pays third, because distribution is the real risk in Indian public health software, not capability. Scale last, and only what passed a gate. Each quarter ends with a number that either opens the next quarter or stops the plan.
 
+## What I would do
+
+Spend the next month on the one-day timed comparison with five workers, before any build, because the central claim is that Setu gives a worker her evening back and a day of timing settles whether that is true. The cost is five worker-days and my own time, and the risk is that it comes back flat, in which case the closeout bet changes shape before a line of Q1 is written. With another month I would have my own baseline for register maintenance instead of the cited 41 minutes, which is the number the whole value case currently rests on.
+
 ## The 12 months
 
 ![Setu roadmap, four quarters](roadmap.png)
@@ -168,6 +172,8 @@ What I deliberately do not track: downloads, registered users, and reports creat
 - The 41-minute figure is a time-motion study cited in the project documents. I have not reproduced it.
 - The 1M worker figure is the one sourced market number. SAM and SOM are my assumptions and are labelled as such.
 - Every number attached to a future date in this document is a target, and the gate next to it says what result would stop the plan.
+
+What is not recorded, and what this plan cannot show, is set out in [LIMITS.md](LIMITS.md).
 
 Written by Krishaa Dave, December 2026.
 
